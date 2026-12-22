@@ -10,7 +10,7 @@ Built with Next.js, Neon Postgres, Better Auth for sign-in, and Vercel AI Gatewa
 
 | Sign in | Create account |
 | --- | --- |
-| <img src="/login.png" alt="Maktabati sign-in screen" width="280"> | <img src="./signup.png" alt="Maktabati create-account screen" width="280"> |
+| <img src="./login.png" alt="Maktabati sign-in screen" width="280"> | <img src="./signup.png" alt="Maktabati create-account screen" width="280"> |
 
 ## Setup (one time only)
 
