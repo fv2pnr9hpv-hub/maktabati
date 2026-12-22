@@ -12,7 +12,7 @@
 
 | تسجيل الدخول | إنشاء حساب |
 | --- | --- |
-| <img src="./docs/screenshots/login.png" alt="شاشة تسجيل الدخول في مكتبتي" width="280"> | <img src="./docs/screenshots/signup.png" alt="شاشة إنشاء حساب في مكتبتي" width="280"> |
+| <img src="./login.png" alt="شاشة تسجيل الدخول في مكتبتي" width="280"> | <img src="./signup.png" alt="شاشة إنشاء حساب في مكتبتي" width="280"> |
 
 ## خطوات الإعداد (مرة واحدة فقط)
 
